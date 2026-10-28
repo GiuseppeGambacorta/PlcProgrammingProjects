@@ -1,0 +1,9 @@
+{attribute 'qualified_only'}
+NAMESPACE modbus
+VAR_GLOBAL
+
+    motor : bool;
+    sensor : bool;
+    button : bool;
+END_VAR
+END_NAMESPACE
