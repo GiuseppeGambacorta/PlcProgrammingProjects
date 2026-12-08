@@ -1,0 +1,178 @@
+{
+	"deviceTree": {
+		"deviceName": "CODESYS_Control_for_Raspberry_Pi_64_SL",
+		"identification": {
+			"type": 4102,
+			"id": "0000 0012",
+			"version": "4.22.0.0"
+		},
+		"moduleListIndex": 0,
+		"plcSettings": {
+			"applicationForIoHandling": "Application",
+			"updateIosInStop": false,
+			"stopResetBehaviour": "KeepCurrentValues",
+			"generateForceVariables": false,
+			"showIoWarningsAsErrors": false,
+			"deviceDiagnosis": false,
+			"symbolicIoAccess": false,
+			"needsBusCycle": false,
+			"needsBusCycleBeforeRead": false,
+			"cycleControlInIec": true
+		},
+		"settings": {
+			"updateAlways": true,
+			"busCycleTask": "DefaultTask",
+			"createBitChannels": false
+		},
+		"parameters": [],
+		"inputChannelEntries": [],
+		"outputChannelEntries": [],
+		"functionBlocks": [],
+		"downwardConnectors": [
+			{
+				"id": 1,
+				"moduleListIndex": 1,
+				"moduleType": 256,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 2,
+				"moduleListIndex": 2,
+				"moduleType": 1280,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 3,
+				"moduleListIndex": 3,
+				"moduleType": 1279,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 4,
+				"moduleListIndex": 4,
+				"slotCount": 1,
+				"moduleType": 504,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"slots": {},
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 5,
+				"moduleListIndex": 6,
+				"moduleType": 769,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 6,
+				"moduleListIndex": 7,
+				"moduleType": 499,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 7,
+				"moduleListIndex": 8,
+				"slotCount": 1,
+				"moduleType": 502,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"slots": {},
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 8,
+				"moduleListIndex": 10,
+				"moduleType": 497,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 9,
+				"moduleListIndex": 11,
+				"moduleType": 496,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			}
+		]
+	},
+	"taskConfig": [
+		{
+			"taskName": "DefaultTask",
+			"taskGuid": "af9b083e-25fc-57c2-9136-923c88388e7c"
+		}
+	],
+	"typeDefinitions": {}
+}

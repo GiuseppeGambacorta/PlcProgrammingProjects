@@ -1,0 +1,1914 @@
+{
+	"deviceTree": {
+		"deviceName": "CODESYS_Control_Win_V3_x64",
+		"identification": {
+			"type": 4096,
+			"id": "0000 0004",
+			"version": "3.5.22.30"
+		},
+		"moduleListIndex": 0,
+		"plcSettings": {
+			"applicationForIoHandling": "Application",
+			"updateIosInStop": false,
+			"stopResetBehaviour": "KeepCurrentValues",
+			"generateForceVariables": false,
+			"showIoWarningsAsErrors": false,
+			"deviceDiagnosis": false,
+			"symbolicIoAccess": false,
+			"needsBusCycle": false,
+			"needsBusCycleBeforeRead": false,
+			"cycleControlInIec": true
+		},
+		"settings": {
+			"updateAlways": true,
+			"busCycleTask": "DefaultTask",
+			"createBitChannels": false
+		},
+		"parameters": [],
+		"inputChannelEntries": [],
+		"outputChannelEntries": [],
+		"functionBlocks": [],
+		"downwardConnectors": [
+			{
+				"id": 1,
+				"moduleListIndex": 1,
+				"moduleType": 256,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [
+					{
+						"deviceName": "Ethernet",
+						"identification": {
+							"type": 110,
+							"id": "0000 0002",
+							"version": "4.2.0.0"
+						},
+						"settings": {
+							"updateAlways": true,
+							"busCycleTask": "DefaultTask",
+							"createBitChannels": false
+						},
+						"parameters": [],
+						"upwardConnector": {
+							"id": 1,
+							"moduleListIndex": 2,
+							"moduleType": 110,
+							"initialStatusFlag": 241,
+							"parameters": [],
+							"inputChannelEntries": [],
+							"outputChannelEntries": [],
+							"functionBlocks": [],
+							"connectorSettings": {
+								"needsBusCycle": false,
+								"needsBusCycleBeforeRead": false
+							}
+						},
+						"inputChannelEntries": [],
+						"outputChannelEntries": [],
+						"downwardConnectors": [
+							{
+								"id": 2,
+								"moduleListIndex": 3,
+								"moduleType": 111,
+								"initialStatusFlag": 241,
+								"parameters": [
+									{
+										"id": 0,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[0, 0, 0, 0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 1,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[0, 0, 0, 0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 2,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[0, 0, 0, 0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 3,
+										"baseType": "TypeDefinition_TransferRateType",
+										"parameterValue": {
+											"value": "0"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 4,
+										"baseType": "TypeDefinition_IPConfigModeType",
+										"parameterValue": {
+											"value": "1"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 5,
+										"baseType": "std:STRING",
+										"parameterValue": {
+											"value": "myDevice"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 6,
+										"baseType": "std:BOOL",
+										"parameterValue": {
+											"value": "true"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 9,
+										"baseType": "std:ARRAY[0..5] OF BYTE",
+										"parameterValue": {
+											"value": "[16#0, 16#0, 16#0, 16#0, 16#0, 16#0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 10,
+										"baseType": "std:STRING",
+										"parameterValue": {
+											"value": "Ethernet"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 11,
+										"baseType": "TypeDefinition_ProtocolEnumType",
+										"parameterValue": {
+											"value": "0"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 12,
+										"baseType": "std:WSTRING",
+										"parameterValue": {
+											"value": "Ethernet"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 13,
+										"baseType": "std:BOOL",
+										"parameterValue": {
+											"value": "FALSE"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 100,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[192, 168, 0, 1]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 101,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[255, 255, 255, 0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 102,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[0, 0, 0, 0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 103,
+										"baseType": "TypeDefinition_TransferRateType",
+										"parameterValue": {
+											"value": "0"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 104,
+										"baseType": "TypeDefinition_IPConfigModeType",
+										"parameterValue": {
+											"value": "1"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 105,
+										"baseType": "std:STRING",
+										"parameterValue": {
+											"value": "my Device"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 106,
+										"baseType": "std:BOOL",
+										"parameterValue": {
+											"value": "true"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 107,
+										"baseType": "TypeDefinition_NetworkStatusType",
+										"parameterValue": {
+											"value": "1"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 108,
+										"baseType": "TypeDefinition_ModuleStatusType",
+										"parameterValue": {
+											"value": "1"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 109,
+										"baseType": "std:ARRAY[0..5] OF BYTE",
+										"parameterValue": {
+											"value": "[16#0, 16#0, 16#0, 16#0, 16#0, 16#0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 110,
+										"baseType": "std:STRING",
+										"parameterValue": {
+											"value": "ether 0"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 111,
+										"baseType": "TypeDefinition_ProtocolEnumType",
+										"parameterValue": {
+											"value": "0"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 200,
+										"baseType": "std:WSTRING",
+										"parameterValue": {
+											"value": ""
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 201,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[192, 168, 0, 2]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 202,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[255, 255, 255, 0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 203,
+										"baseType": "std:ARRAY[0..3] OF BYTE",
+										"parameterValue": {
+											"value": "[0, 0, 0, 0]"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "ReadWrite"
+										}
+									},
+									{
+										"id": 2006,
+										"baseType": "TypeDefinition_EthDiag",
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "Read",
+											"offlineAccess": "Read"
+										}
+									},
+									{
+										"id": 2007,
+										"baseType": "std:BOOL",
+										"parameterValue": {
+											"value": "FALSE"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "None",
+											"offlineAccess": "None"
+										}
+									},
+									{
+										"id": 10000000,
+										"baseType": "std:BOOL",
+										"parameterValue": {
+											"value": "false"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "None"
+										}
+									},
+									{
+										"id": 10000001,
+										"baseType": "std:BOOL",
+										"parameterValue": {
+											"value": "true"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "None"
+										}
+									},
+									{
+										"id": 10000004,
+										"baseType": "std:BOOL",
+										"parameterValue": {
+											"value": "true"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "None"
+										}
+									},
+									{
+										"id": 20000000,
+										"baseType": "std:__XWORD",
+										"parameterValue": {
+											"value": "0"
+										},
+										"attributes": {
+											"channel": "None",
+											"onlineAccess": "ReadWrite",
+											"offlineAccess": "None"
+										}
+									}
+								],
+								"inputChannelEntries": [],
+								"outputChannelEntries": [],
+								"devices": [
+									{
+										"deviceName": "Modbus_TCP_Client",
+										"identification": {
+											"type": 88,
+											"id": "0000 0003",
+											"version": "4.6.0.0"
+										},
+										"settings": {
+											"updateAlways": true,
+											"busCycleTask": "DefaultTask",
+											"createBitChannels": false
+										},
+										"parameters": [],
+										"upwardConnector": {
+											"id": 1,
+											"moduleListIndex": 4,
+											"moduleType": 88,
+											"initialStatusFlag": 1,
+											"parameters": [],
+											"inputChannelEntries": [],
+											"outputChannelEntries": [],
+											"functionBlocks": [],
+											"connectorSettings": {
+												"needsBusCycle": false,
+												"needsBusCycleBeforeRead": false
+											}
+										},
+										"inputChannelEntries": [],
+										"outputChannelEntries": [],
+										"downwardConnectors": [
+											{
+												"id": 2,
+												"moduleListIndex": 5,
+												"moduleType": 88,
+												"initialStatusFlag": 1,
+												"parameters": [
+													{
+														"id": 8002,
+														"baseType": "std:BOOL",
+														"parameterValue": {
+															"value": "TRUE"
+														},
+														"attributes": {
+															"channel": "None",
+															"onlineAccess": "Read",
+															"offlineAccess": "ReadWrite"
+														}
+													},
+													{
+														"id": 9001,
+														"baseType": "std:UDINT",
+														"parameterValue": {
+															"value": "1000"
+														},
+														"attributes": {
+															"channel": "None",
+															"onlineAccess": "ReadWrite",
+															"offlineAccess": "ReadWrite"
+														}
+													},
+													{
+														"id": 9002,
+														"baseType": "std:BOOL",
+														"parameterValue": {
+															"value": "TRUE"
+														},
+														"attributes": {
+															"channel": "None",
+															"onlineAccess": "ReadWrite",
+															"offlineAccess": "ReadWrite"
+														}
+													},
+													{
+														"id": 9003,
+														"baseType": "std:BOOL",
+														"parameterValue": {
+															"value": "FALSE"
+														},
+														"attributes": {
+															"channel": "None",
+															"onlineAccess": "ReadWrite",
+															"offlineAccess": "ReadWrite"
+														}
+													}
+												],
+												"inputChannelEntries": [],
+												"outputChannelEntries": [],
+												"devices": [
+													{
+														"deviceName": "Modbus_TCP_Server",
+														"identification": {
+															"type": 89,
+															"id": "0000 0005",
+															"version": "4.6.0.0"
+														},
+														"settings": {
+															"updateAlways": true,
+															"busCycleTask": "DefaultTask",
+															"createBitChannels": true
+														},
+														"parameters": [],
+														"upwardConnector": {
+															"id": 1,
+															"moduleListIndex": 6,
+															"moduleType": 89,
+															"initialStatusFlag": 1,
+															"parameters": [
+																{
+																	"id": 9100,
+																	"baseType": "std:USINT",
+																	"parameterValue": {
+																		"value": "16#FF"
+																	},
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "ReadWrite",
+																		"offlineAccess": "ReadWrite"
+																	}
+																},
+																{
+																	"id": 9101,
+																	"baseType": "std:DWORD",
+																	"parameterValue": {
+																		"value": "1000"
+																	},
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "ReadWrite",
+																		"offlineAccess": "ReadWrite"
+																	}
+																},
+																{
+																	"id": 9102,
+																	"baseType": "std:ARRAY[0..3] OF BYTE",
+																	"parameterValue": {
+																		"value": "[127, 0, 0, 1]"
+																	},
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "ReadWrite",
+																		"offlineAccess": "ReadWrite"
+																	}
+																},
+																{
+																	"id": 9103,
+																	"baseType": "std:UINT",
+																	"parameterValue": {
+																		"value": "502"
+																	},
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "ReadWrite",
+																		"offlineAccess": "ReadWrite"
+																	}
+																},
+																{
+																	"id": 9200,
+																	"baseType": "TypeDefinition_ServerDiagT",
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "Read",
+																		"offlineAccess": "Read"
+																	}
+																},
+																{
+																	"id": 9201,
+																	"baseType": "std:BOOL",
+																	"parameterValue": {
+																		"value": "FALSE"
+																	},
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "None",
+																		"offlineAccess": "None"
+																	}
+																},
+																{
+																	"id": 17825792,
+																	"baseType": "TypeDefinition_CHANNEL_PACKED",
+																	"parameterValue": {
+																		"components": [
+																			{
+																				"identifier": "FunctionCode",
+																				"value": "15"
+																			},
+																			{
+																				"identifier": "ReadOffset",
+																				"value": "0"
+																			},
+																			{
+																				"identifier": "ReadLength",
+																				"value": "0"
+																			},
+																			{
+																				"identifier": "WriteOffset",
+																				"value": "0"
+																			},
+																			{
+																				"identifier": "WriteLength",
+																				"value": "10"
+																			},
+																			{
+																				"identifier": "Trigger",
+																				"value": "5"
+																			},
+																			{
+																				"identifier": "CycleTime",
+																				"value": "20"
+																			},
+																			{
+																				"identifier": "ErrorHandling",
+																				"value": "TRUE"
+																			}
+																		]
+																	},
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "ReadWrite",
+																		"offlineAccess": "ReadWrite"
+																	}
+																},
+																{
+																	"id": 25296896,
+																	"baseType": "std:ARRAY[0..1] OF BYTE",
+																	"attributes": {
+																		"channel": "Output",
+																		"onlineAccess": "ReadWrite",
+																		"offlineAccess": "ReadWrite"
+																	},
+																	"mappings": {
+																		"mapping": "GeneratedVariableForDefaultMapping0",
+																		"tasks": [
+																			"DefaultTask"
+																		],
+																		"mappingTypeCategory": "Array",
+																		"submappings": [
+																			{
+																				"componentIdentifier": "0",
+																				"mapping": "GeneratedVariableForDefaultMapping1",
+																				"tasks": [
+																					"DefaultTask"
+																				],
+																				"mappingTypeCategory": "Bitfield",
+																				"submappings": [
+																					{
+																						"componentIdentifier": "0",
+																						"mapping": "modbus.motor",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "1",
+																						"mapping": "GeneratedVariableForDefaultMapping2",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "2",
+																						"mapping": "GeneratedVariableForDefaultMapping3",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "3",
+																						"mapping": "GeneratedVariableForDefaultMapping4",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "4",
+																						"mapping": "GeneratedVariableForDefaultMapping5",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "5",
+																						"mapping": "GeneratedVariableForDefaultMapping6",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "6",
+																						"mapping": "GeneratedVariableForDefaultMapping7",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "7",
+																						"mapping": "GeneratedVariableForDefaultMapping8",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					}
+																				]
+																			},
+																			{
+																				"componentIdentifier": "1",
+																				"mapping": "GeneratedVariableForDefaultMapping9",
+																				"tasks": [
+																					"DefaultTask"
+																				],
+																				"mappingTypeCategory": "Bitfield",
+																				"submappings": [
+																					{
+																						"componentIdentifier": "0",
+																						"mapping": "GeneratedVariableForDefaultMapping10",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "1",
+																						"mapping": "GeneratedVariableForDefaultMapping11",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "2",
+																						"mapping": "GeneratedVariableForDefaultMapping12",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "3",
+																						"mapping": "GeneratedVariableForDefaultMapping13",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "4",
+																						"mapping": "GeneratedVariableForDefaultMapping14",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "5",
+																						"mapping": "GeneratedVariableForDefaultMapping15",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "6",
+																						"mapping": "GeneratedVariableForDefaultMapping16",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "7",
+																						"mapping": "GeneratedVariableForDefaultMapping17",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					}
+																				]
+																			}
+																		]
+																	}
+																},
+																{
+																	"id": 34603008,
+																	"baseType": "TypeDefinition_CHANNEL_PACKED",
+																	"parameterValue": {
+																		"components": [
+																			{
+																				"identifier": "FunctionCode",
+																				"value": "2"
+																			},
+																			{
+																				"identifier": "ReadOffset",
+																				"value": "0"
+																			},
+																			{
+																				"identifier": "ReadLength",
+																				"value": "5"
+																			},
+																			{
+																				"identifier": "WriteOffset",
+																				"value": "0"
+																			},
+																			{
+																				"identifier": "WriteLength",
+																				"value": "0"
+																			},
+																			{
+																				"identifier": "Trigger",
+																				"value": "5"
+																			},
+																			{
+																				"identifier": "CycleTime",
+																				"value": "20"
+																			},
+																			{
+																				"identifier": "ErrorHandling",
+																				"value": "TRUE"
+																			}
+																		]
+																	},
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "ReadWrite",
+																		"offlineAccess": "ReadWrite"
+																	}
+																},
+																{
+																	"id": 37814272,
+																	"baseType": "std:ARRAY[0..0] OF BYTE",
+																	"attributes": {
+																		"channel": "Input",
+																		"onlineAccess": "ReadWrite",
+																		"offlineAccess": "ReadWrite"
+																	},
+																	"mappings": {
+																		"mapping": "GeneratedVariableForDefaultMapping18",
+																		"tasks": [
+																			"DefaultTask"
+																		],
+																		"mappingTypeCategory": "Array",
+																		"submappings": [
+																			{
+																				"componentIdentifier": "0",
+																				"mapping": "GeneratedVariableForDefaultMapping19",
+																				"tasks": [
+																					"DefaultTask"
+																				],
+																				"mappingTypeCategory": "Bitfield",
+																				"submappings": [
+																					{
+																						"componentIdentifier": "0",
+																						"mapping": "modbus.sensor",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "1",
+																						"mapping": "modbus.button",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "2",
+																						"mapping": "GeneratedVariableForDefaultMapping20",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "3",
+																						"mapping": "GeneratedVariableForDefaultMapping21",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "4",
+																						"mapping": "GeneratedVariableForDefaultMapping22",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "5",
+																						"mapping": "GeneratedVariableForDefaultMapping23",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "6",
+																						"mapping": "GeneratedVariableForDefaultMapping24",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					},
+																					{
+																						"componentIdentifier": "7",
+																						"mapping": "GeneratedVariableForDefaultMapping25",
+																						"tasks": [
+																							"DefaultTask"
+																						],
+																						"mappingTypeCategory": "Numeric"
+																					}
+																				]
+																			}
+																		]
+																	}
+																},
+																{
+																	"id": 1879052288,
+																	"baseType": "std:UDINT",
+																	"parameterValue": {
+																		"value": "16#03050B00"
+																	},
+																	"attributes": {
+																		"channel": "None",
+																		"onlineAccess": "Read",
+																		"offlineAccess": "Read"
+																	}
+																}
+															],
+															"inputChannelEntries": [
+																{
+																	"mappedVariable": "modbus.sensor",
+																	"mappingType": "std:BIT",
+																	"componentPath": ".0",
+																	"pathToMappedComponent": "",
+																	"parameterIndex": 9
+																},
+																{
+																	"mappedVariable": "modbus.button",
+																	"mappingType": "std:BIT",
+																	"componentPath": ".1",
+																	"pathToMappedComponent": "",
+																	"parameterIndex": 9
+																}
+															],
+															"outputChannelEntries": [
+																{
+																	"mappedVariable": "modbus.motor",
+																	"mappingType": "std:BIT",
+																	"componentPath": ".0",
+																	"pathToMappedComponent": "",
+																	"parameterIndex": 7
+																}
+															],
+															"functionBlocks": [
+																{
+																	"instanceName": "Modbus_TCP_Server",
+																	"fbName": "ModbusTCPSlave",
+																	"namespace": "IoDrvModbusTCP",
+																	"initialize": "Initialize",
+																	"fbTypeInputMethod": false,
+																	"cyclicCalls": []
+																}
+															],
+															"connectorSettings": {
+																"needsBusCycle": false,
+																"needsBusCycleBeforeRead": false
+															}
+														},
+														"inputChannelEntries": [],
+														"outputChannelEntries": [],
+														"downwardConnectors": [
+															{
+																"id": 2,
+																"moduleListIndex": 7,
+																"moduleType": 95,
+																"initialStatusFlag": 1,
+																"parameters": [],
+																"inputChannelEntries": [],
+																"outputChannelEntries": [],
+																"devices": [],
+																"functionBlocks": [],
+																"connectorSettings": {
+																	"needsBusCycle": false,
+																	"needsBusCycleBeforeRead": false
+																}
+															}
+														]
+													}
+												],
+												"functionBlocks": [
+													{
+														"instanceName": "Modbus_TCP_Client",
+														"fbName": "IoDrvModbusTCP",
+														"namespace": "IoDrvModbusTCP",
+														"initialize": "Initialize",
+														"fbTypeInputMethod": false,
+														"cyclicCalls": []
+													}
+												],
+												"connectorSettings": {
+													"needsBusCycle": true,
+													"needsBusCycleBeforeRead": true
+												}
+											}
+										]
+									}
+								],
+								"functionBlocks": [
+									{
+										"instanceName": "Ethernet",
+										"fbName": "IoDrvEthernet",
+										"namespace": "IoDrvEthernet",
+										"initialize": "Initialize",
+										"fbTypeInputMethod": false,
+										"cyclicCalls": []
+									}
+								],
+								"connectorSettings": {
+									"needsBusCycle": true,
+									"needsBusCycleBeforeRead": false
+								}
+							}
+						]
+					}
+				],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			},
+			{
+				"id": 2,
+				"moduleListIndex": 8,
+				"moduleType": 769,
+				"initialStatusFlag": 1,
+				"parameters": [],
+				"inputChannelEntries": [],
+				"outputChannelEntries": [],
+				"devices": [],
+				"functionBlocks": [],
+				"connectorSettings": {
+					"needsBusCycle": false,
+					"needsBusCycleBeforeRead": false
+				}
+			}
+		]
+	},
+	"taskConfig": [
+		{
+			"taskName": "DefaultTask",
+			"taskGuid": "af9b083e-25fc-57c2-9136-923c88388e7c"
+		}
+	],
+	"typeDefinitions": {
+		"TypeDefinition_EthDiag": {
+			"$type": "Struct",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "CurrentIP",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "CurrentSubnet",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "CurrentGateway",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "IPChanges",
+					"type": "std:UDINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		},
+		"TypeDefinition_ProtocolEnumType": {
+			"$type": "Enum",
+			"baseType": "std:BYTE",
+			"components": [
+				{
+					"identifier": "IEEE_802_3",
+					"value": "0"
+				},
+				{
+					"identifier": "IEEE_802_4",
+					"value": "1"
+				}
+			]
+		},
+		"TypeDefinition_IPConfigModeType": {
+			"$type": "Enum",
+			"baseType": "std:BYTE",
+			"components": [
+				{
+					"identifier": "FIXED",
+					"value": "0"
+				},
+				{
+					"identifier": "BOOTP",
+					"value": "1"
+				},
+				{
+					"identifier": "DHCP",
+					"value": "2"
+				}
+			]
+		},
+		"TypeDefinition_TransferRateType": {
+			"$type": "Enum",
+			"baseType": "std:BYTE",
+			"components": [
+				{
+					"identifier": "Auto",
+					"value": "0"
+				},
+				{
+					"identifier": "T10MBit_full",
+					"value": "1"
+				},
+				{
+					"identifier": "T10MBit_half",
+					"value": "2"
+				},
+				{
+					"identifier": "T100MBit_full",
+					"value": "3"
+				},
+				{
+					"identifier": "T100MBit_half",
+					"value": "4"
+				}
+			]
+		},
+		"TypeDefinition_NetworkStatusType": {
+			"$type": "Enum",
+			"baseType": "std:BYTE",
+			"components": [
+				{
+					"identifier": "WaitParameters",
+					"value": "0"
+				},
+				{
+					"identifier": "WaitConfiguration",
+					"value": "1"
+				},
+				{
+					"identifier": "DataExchanges",
+					"value": "2"
+				},
+				{
+					"identifier": "Error",
+					"value": "3"
+				},
+				{
+					"identifier": "DuplicateIPAddress",
+					"value": "4"
+				}
+			]
+		},
+		"TypeDefinition_ModuleStatusType": {
+			"$type": "Enum",
+			"baseType": "std:BYTE",
+			"components": [
+				{
+					"identifier": "WaitParameters",
+					"value": "0"
+				},
+				{
+					"identifier": "WaitConfiguration",
+					"value": "1"
+				},
+				{
+					"identifier": "Running",
+					"value": "2"
+				},
+				{
+					"identifier": "RecoverableError",
+					"value": "3"
+				}
+			]
+		},
+		"TypeDefinition_FBInstance": {
+			"$type": "Struct",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "FBType",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "FBDiagType",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "InitMethodName",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		},
+		"TypeDefinition_CHANNEL": {
+			"$type": "Struct",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "CycleTime",
+					"type": "std:DWORD",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ReadOffset",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ReadLength",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "WriteOffset",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "WriteLength",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ChannelName",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "AccessType",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Trigger",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ChannelComment",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ErrorHandling",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		},
+		"TypeDefinition_CHANNEL2": {
+			"$type": "Struct",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "CycleTime",
+					"type": "std:DWORD",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "FunctionCode",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ReadOffset",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ReadLength",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "WriteOffset",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "WriteLength",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ChannelName",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "AccessType",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Trigger",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ChannelComment",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ErrorHandling",
+					"type": "std:STRING",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		},
+		"TypeDefinition_CHANNEL_PACKED": {
+			"$type": "Struct",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "FunctionCode",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ReadOffset",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ReadLength",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "WriteOffset",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "WriteLength",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Trigger",
+					"type": "TypeDefinition_TriggerEnumType",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "CycleTime",
+					"type": "std:DWORD",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ErrorHandling",
+					"type": "TypeDefinition_ErrorHandlingEnumType",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "EnableRegisterBitMapping",
+					"type": "std:BOOL",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		},
+		"TypeDefinition_CHANNEL_INIT": {
+			"$type": "Struct",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "FunctionCode",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "WriteOffset",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "WriteLength",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "InitValue",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		},
+		"TypeDefinition_ServerDiagT": {
+			"$type": "Struct",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "StructVersion",
+					"type": "std:UDINT",
+					"defaultValue": {
+						"value": "1"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "None"
+				},
+				{
+					"identifier": "ComState",
+					"type": "TypeDefinition_ComState",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "align",
+					"type": "std:UINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "None"
+				},
+				{
+					"identifier": "RequestCounter",
+					"type": "std:UDINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ErrorCounter",
+					"type": "std:UDINT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "LastError",
+					"type": "TypeDefinition_LastErrorT",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		},
+		"TypeDefinition_LastErrorT": {
+			"$type": "Struct",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "Timestamp",
+					"type": "std:DATE_AND_TIME",
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ChannelIndex",
+					"type": "std:INT",
+					"defaultValue": {
+						"value": "-1"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "ErrorCode",
+					"type": "TypeDefinition_MBErrorCode",
+					"defaultValue": {
+						"value": "16#FF"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		},
+		"TypeDefinition_TriggerEnumType": {
+			"$type": "Enum",
+			"baseType": "std:USINT",
+			"components": [
+				{
+					"identifier": "TRIGGER_APP",
+					"value": "0"
+				},
+				{
+					"identifier": "TRIGGER_CYCLIC",
+					"value": "5"
+				},
+				{
+					"identifier": "TRIGGER_RISING_EDGE",
+					"value": "6"
+				}
+			]
+		},
+		"TypeDefinition_ErrorHandlingEnumType": {
+			"$type": "Enum",
+			"baseType": "std:BOOL",
+			"components": [
+				{
+					"identifier": "KeepLastValue",
+					"value": "true"
+				},
+				{
+					"identifier": "SetZero",
+					"value": "false"
+				}
+			]
+		},
+		"TypeDefinition_ComState": {
+			"$type": "Enum",
+			"baseType": "std:UINT",
+			"components": [
+				{
+					"identifier": "OFF",
+					"value": "0"
+				},
+				{
+					"identifier": "CONNECTING",
+					"value": "1"
+				},
+				{
+					"identifier": "CONNECTED",
+					"value": "2"
+				},
+				{
+					"identifier": "DISCONNECTING",
+					"value": "3"
+				},
+				{
+					"identifier": "SOCKET_ERROR",
+					"value": "4"
+				}
+			]
+		},
+		"TypeDefinition_MBErrorCode": {
+			"$type": "Enum",
+			"baseType": "std:UINT",
+			"components": [
+				{
+					"identifier": "RESPONSE_SUCCESS",
+					"value": "0"
+				},
+				{
+					"identifier": "ILLEGAL_FUNCTION",
+					"value": "1"
+				},
+				{
+					"identifier": "ILLEGAL_DATA_ADDRESS",
+					"value": "2"
+				},
+				{
+					"identifier": "ILLEGAL_DATA_VALUE",
+					"value": "3"
+				},
+				{
+					"identifier": "SERVER_DEVICE_FAILURE",
+					"value": "4"
+				},
+				{
+					"identifier": "ACKNOWLEDGE",
+					"value": "5"
+				},
+				{
+					"identifier": "SERVER_DEVICE_BUSY",
+					"value": "6"
+				},
+				{
+					"identifier": "MEMORY_PARITY_ERROR",
+					"value": "8"
+				},
+				{
+					"identifier": "GATEWAY_PATH_UNAVAILABLE",
+					"value": "16#0A"
+				},
+				{
+					"identifier": "GATEWAY_TARGET_FAILED_TO_RESPOND",
+					"value": "16#0B"
+				},
+				{
+					"identifier": "RESPONSE_TIMEOUT",
+					"value": "16#A1"
+				},
+				{
+					"identifier": "RESPONSE_CRC_FAIL",
+					"value": "16#A2"
+				},
+				{
+					"identifier": "SERVER",
+					"value": "16#A3"
+				},
+				{
+					"identifier": "RESPONSE_WRONG_FUNCTIONCODE",
+					"value": "16#A4"
+				},
+				{
+					"identifier": "TCP_COMMUNICATION_ERROR",
+					"value": "16#A5"
+				},
+				{
+					"identifier": "RESPONSE_INVALID_DATA",
+					"value": "16#A6"
+				},
+				{
+					"identifier": "RESPONSE_INVALID_PROTOCOL",
+					"value": "16#A7"
+				},
+				{
+					"identifier": "RESPONSE_INVALID_HEADER",
+					"value": "16#A8"
+				},
+				{
+					"identifier": "UNDEFINED",
+					"value": "16#FF"
+				}
+			]
+		},
+		"TypeDefinition_REGISTERBITS": {
+			"$type": "Bitfield",
+			"baseType": "std:WORD",
+			"iecType": "",
+			"iecTypeLib": "",
+			"components": [
+				{
+					"identifier": "Bit0",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit1",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit2",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit3",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit4",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit5",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit6",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit7",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit8",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit9",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit10",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit11",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit12",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit13",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit14",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				},
+				{
+					"identifier": "Bit15",
+					"type": "std:BOOL",
+					"defaultValue": {
+						"value": "FALSE"
+					},
+					"onlineAccess": "ReadWrite",
+					"offlineAccess": "ReadWrite"
+				}
+			]
+		}
+	}
+}

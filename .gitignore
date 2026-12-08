@@ -1,0 +1,12 @@
+# File temporanei e di lock di CODESYS
+*.~u
+*~
+
+# File di compilazione, boot e cache
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+*.precompilecache
+
+# Impostazioni locali utente / macchina (es. -AllUsers.opt, -nomePC.opt)
+*.opt

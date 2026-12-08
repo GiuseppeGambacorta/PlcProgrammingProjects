@@ -1,0 +1,89 @@
+{
+	"deviceDescription": {
+		"identification": {
+			"type": 89,
+			"id": "0000 0005",
+			"version": "4.6.0.0"
+		}
+	},
+	"extensions": {
+		"modbus.tcp.server": {
+			"configuration": {
+				"ipAddress": "127.0.0.1",
+				"responseTimeout": 1000,
+				"port": 502,
+				"enableFallbackIp": false,
+				"secondIpAddress": "0.0.0.0",
+				"preferredLine": 0,
+				"connectInactiveLine": true,
+				"modbusChannels": [
+					{
+						"index": 1,
+						"channelName": "ReadDiscreteinputs",
+						"accessType": 2,
+						"trigger": 5,
+						"cycleTime": 20,
+						"readOffset": 0,
+						"readLength": 5,
+						"errorHandling": 0,
+						"writeOffset": 0,
+						"writeLength": 0,
+						"comment": ""
+					},
+					{
+						"index": 0,
+						"channelName": "writeCoils",
+						"accessType": 15,
+						"trigger": 5,
+						"cycleTime": 20,
+						"readOffset": 0,
+						"readLength": 0,
+						"errorHandling": 0,
+						"writeOffset": 0,
+						"writeLength": 10,
+						"comment": ""
+					}
+				],
+				"modbusInitChannels": []
+			},
+			"ioMapping": {
+				"inputMappings": [
+					{
+						"name": "ReadDiscreteinputs",
+						"mappingTarget": "",
+						"components": {
+							"0": {
+								"mappingTarget": "",
+								"components": {
+									"0": {
+										"mappingTarget": "modbus.sensor"
+									},
+									"1": {
+										"mappingTarget": "modbus.button"
+									}
+								}
+							}
+						}
+					}
+				],
+				"outputMappings": [
+					{
+						"name": "writeCoils",
+						"mappingTarget": "",
+						"components": {
+							"0": {
+								"mappingTarget": "",
+								"components": {
+									"0": {
+										"mappingTarget": "modbus.motor"
+									}
+								}
+							}
+						}
+					}
+				],
+				"bidirectionalMappings": []
+			}
+		}
+	}
+}

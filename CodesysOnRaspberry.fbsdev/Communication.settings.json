@@ -1,0 +1,22 @@
+{
+    "device": {
+        "nodeName": "rasp"
+    },
+    "gateway": {
+        "name": "primo",
+        "hostName": "localhost",
+        "port": 1217,
+        "type": "CODESYS.GwV3"
+    },
+    "scanInformation": {
+        "nodeName": "rasp",
+        "lastKnownAddress": "0003.666C.80E3",
+        "targetId": "0000 0012",
+        "targetType": "Softmotion3S",
+        "targetVersion": "4.22.0.0",
+        "targetVendor": "CODESYS GmbH",
+        "serialNumber": "10000000487c37f5",
+        "targetName": "CODESYS Control for Raspberry Pi 64 SL",
+        "encryptedCommunication": "Supported"
+    }
+}
